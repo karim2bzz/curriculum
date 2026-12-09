@@ -444,6 +444,8 @@ body {
 .dl-btn {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
+  text-align: center;
   gap: 11px;
   background: var(--text);
   color: var(--white);
@@ -457,7 +459,6 @@ body {
 }
 
 .dl-btn:hover { opacity: 0.85; }
-.dl-btn img { width: 19px; height: 19px; filter: invert(1); opacity: 0.85; }
 
 /* ── YMG ── */
 .ymg-logo {
